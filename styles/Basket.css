@@ -21,6 +21,11 @@ margin: 0;
   width: fit-content;
   margin: 0;
 }
+.web-title{
+  font-size: clamp(2rem, 8vw, 8rem);
+  font-weight: bold;
+  color: rgb(17, 17, 238);
+}
 .menu-container{
   padding: 0 2%;
 }

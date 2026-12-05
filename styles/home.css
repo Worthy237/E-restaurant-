@@ -1,0 +1,142 @@
+body{
+  padding: 0;
+}
+.nav-main{
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  margin-top: 0;
+  right: 0;
+  left: 0;
+  height: 40%;
+  z-index: 100;
+  
+
+}
+.home-icon{
+  width: fit-content;
+  margin-right: 4%;
+  padding: 2%;
+}
+.home-icon-container{
+  width: fit-content;
+}
+.header-bar{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.web-title{
+  font-size: clamp(2rem, 8vw, 6rem);
+  font-weight: bold;
+  color: yellow;
+}
+.main-container{
+ padding-top: 25%;
+ font-family: roboto, arial;
+  display: grid;
+  grid-template-rows: 1fr;
+  row-gap: -1%;
+}
+.first-section{
+  
+  padding: 1px 1px;
+  width: 100%;
+  display: grid;
+  grid-template-rows: 1fr;
+  row-gap: 3%;
+}
+.first-section img{
+  width: 100%;
+  height: 100%;
+}
+.slide{
+  width: 100%;
+  height: fit-content;
+  overflow: hidden;
+  border-radius: 12px;
+}
+.slide .track{
+  display: flex;
+  width: 300%;
+  height: 100%;
+  animation: slide 9s infinite;
+}
+.slide img{
+  width: 33.333%;
+  height: 100%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+.achu-img{
+  width: 100%;
+  height: 100%;
+  
+  object-fit: contain;
+
+}
+@keyframes slide{
+  0% {transform: translateX(0);}
+  30% {transform: translateX(0);}
+  33% {transform: translateX(-33.333%);}
+  63% {transform: translateX(-33.333%);}
+  66% {transform: translateX(-66.6666%);}
+  93% {transform: translateX(-66.6666%);}
+  100%{transform: translateX(0);}
+}
+a{
+  color: blue;
+}
+.text-section{
+  padding-top: 30%;
+  font-size: clamp(2rem, 5vw, 5rem);
+  display: grid;
+  grid-template-rows: 1fr;
+  
+  background-color: rgb(207, 207, 207);
+  padding-left: 3%;
+  padding-right: 3%;
+  padding-bottom: 3%;
+}
+.text-section div{
+  line-height: 45px;
+  color: black;
+ 
+}
+.text-section a {
+  display: inline-block;
+}
+.buttom-section{
+  display: grid;
+  grid-template-rows: 1fr;
+  row-gap: 8%;
+  background-color: blueviolet;
+  padding-left: 3%;
+  padding-right: 3%;
+  padding-top: 6%;
+  padding-bottom: 6%;
+  width: 100%;
+  height: 100%;
+  border-radius: 4px;
+}
+.buttom-section div{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+  padding: 1% 0 ;
+
+}
+.about-dev{
+  background-color: rgb(204, 203, 203);
+  padding: 8% 2%;
+  margin-bottom: 0;
+  
+}
+.about-dev div{
+  display: flex;
+  justify-content: space-between;
+  color: rgb(146, 146, 146);
+  padding: 1% 1%;
+}

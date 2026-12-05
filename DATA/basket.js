@@ -218,8 +218,8 @@
                 matchingFood = item;
               }
             })
-            let foodimage = matchingFood.image;
-             foodOrderData += `${foodimage} 
+            let foodimage = window.location.origin + "/" + matchingFood.image;
+             foodOrderData += `${foodimage} \n
 Food Name : ${matchingFood.name}Food Price : ${matchingFood.price }Quantity: ${basketItem.quantity}
               
               `
