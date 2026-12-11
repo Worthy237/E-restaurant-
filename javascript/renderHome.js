@@ -1,4 +1,5 @@
 import { Card } from "../DATA/advert.js";
+
 const CartHtml = document.querySelector('.first-section-js');
 let htmlHolder = '';
 Card.forEach((advertItem, index)=> {
@@ -11,7 +12,7 @@ Card.forEach((advertItem, index)=> {
       <img src="${advertItem.image3}">
     </div>
   </div>
-  <div class="text-section">
+  <div class="text-section text-section${advertItem.numb}">
     <div>
       ${advertItem.pretext} 
     </div>

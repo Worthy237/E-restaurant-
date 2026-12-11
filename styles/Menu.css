@@ -79,3 +79,8 @@
   color: rgb(37, 243, 37);
   box-shadow: 5px 3px 8px rgba(0, 0, 0, 0.6);
 }
+.Search-not-found{
+  color: red;
+  font-weight: bold;
+  padding: 30% 5%;
+}

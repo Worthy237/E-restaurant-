@@ -227,8 +227,8 @@ Food Name : ${matchingFood.name}Food Price : ${matchingFood.price }Quantity: ${b
           })
           const buttonHTML = document.querySelector('.js-button-order');
           const phoneNumber = 237651786051;
-          let finalData = `Greetings Please I Wish To Order This, Can You Provide Me With Your Payment Method Thanks 
-          ${foodOrderData}
+          let finalData = `${foodOrderData}Greetings Please I Wish To Order This, Can You Provide Me With Your Payment Method Thanks 
+          
           Total Food Price : ${calculatToatlBasketPrice()} 
           Delivery Fee : ${CalculateDiliveryFee()},
           GRAND TOTAL : ${grantTotal()}

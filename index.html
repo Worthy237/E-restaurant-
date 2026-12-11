@@ -6,6 +6,7 @@
     <title>
       MY E-Resturant
     </title>
+    
     <link rel="stylesheet" href="styles/general.css">
     <link rel="stylesheet" href="styles/header.css">
     <link rel="stylesheet" href="styles/Menu.css">
@@ -14,14 +15,17 @@
     <nav class="nav-main">
       <div class="header-bar">
         <div class="home-icon-container">
-          <img src="icons/home.svg" class="home-icon">
+          <a href="home.html">
+            <img src="icons/home.svg" class="home-icon">
+          </a>
+          
         </div>
         <div class="search-bar-container">
           <div>
-            <input placeholder="Search Here" class="input-bar">
+            <input placeholder="Search Here" class="input-bar js-search-input">
           </div>
           <div class="search-icon-container">
-            <button class="search-button">
+            <button class="search-button js-search-button">
             
               <img src="icons/search-icon.png" class="search-icon">
             </button>
@@ -29,7 +33,9 @@
           
         </div>
         <div class="menu-container">
+          <a href="index.html">
             <img src="icons/hamburger-menu.png" class="menu-icon">
+          </a>
         </div>
       </div>
       <div class="cart-container">
